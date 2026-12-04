@@ -18,7 +18,7 @@ Project("{E24C65DC-7377-472B-9ABA-BC803B73C61A}") = "C:\...\WebSite\", "WebSite\
 		Release.AspNetCompiler.Debug = "False"
 		VWDPort = "2806"
 		DefaultWebSiteLanguage = "Visual Basic"
-	TargetFrameworkMoniker = ".NETFramework,Version%3Dv4.0"
+	TargetFrameworkMoniker = ".NETFramework,Version%3Dv4.7.2"
 EndProjectSection
 EndProject
 Global
